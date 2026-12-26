@@ -10,9 +10,11 @@ class Account {
     public:
     Account();
 
+    //  Data Setter for Username and PINS
     bool setUsername(std::string newUser);
     bool setPins(std::string newPin);
 
+    //  Data Getter for Username and PINS
     std::string getUsername();
     std::string getPins();
 };
