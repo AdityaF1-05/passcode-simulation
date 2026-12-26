@@ -1,8 +1,7 @@
-# ACCOUNT MAKER
+# PASSCODE AND ACCOUNT MAKER
 
 ## A Simple Account and simple Identity maker
 
----
 
 ### **Features**
 - Input for Username and PIN
